@@ -1,57 +1,88 @@
-# Deep Learning Practicals
-
-A collection of hands-on laboratory assignments, Jupyter notebooks, and Python scripts covering core concepts, architectures, and applications in Deep Learning.
+# Deep Learning Practical Series
 
 ## Overview
 
-This repository contains implementations of various neural network models, optimization techniques, and deep learning workflows developed during coursework. Each practical focuses on understanding the mathematical foundations, building models from scratch or using modern frameworks, and evaluating performance on standard datasets.
+This repository contains Python practicals and implementations of various concepts related to Deep Learning and Artificial Neural Networks.
 
-## Technologies & Frameworks
+The purpose of this repository is to understand theoretical concepts through practical coding implementations.
 
-* **Language:** Python 3.x
-* **Deep Learning Frameworks:** TensorFlow / Keras, PyTorch
-* **Data Manipulation & Math:** NumPy, Pandas
-* **Visualization:** Matplotlib, Seaborn
-* **Environment:** Jupyter Notebook / Google Colab
+## Technologies Used
 
-## Repository Structure
+- Python 3.x
+- Visual Studio Code
+- Git & GitHub
 
-```text
-├── Practical_01/          # Code, notebooks, and outputs for Practical 1
-├── Practical_02/          # Code, notebooks, and outputs for Practical 2
-├── Practical_03/          # Code, notebooks, and outputs for Practical 3
-├── datasets/              # Sample datasets or download scripts (if applicable)
-├── requirements.txt       # Required Python dependencies
-└── README.md              # Project documentation
+## Requirements
+
+- Python 3.x installed
+- VS Code or any Python IDE
+- Required Python libraries (mentioned in individual practicals, if applicable)
+
+## Installation & Setup
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_REPOSITORY_URL
 ```
 
-## Setup & Installation
+**2. Navigate to the project directory**
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   cd your-repo-name
-   ```
+```bash
+cd YOUR_PROJECT_FOLDER
+```
 
-2. **Create a virtual environment (optional but recommended):**
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows use: venv\Scripts\activate
-   ```
+**3. Create a virtual environment (optional)**
 
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+python -m venv venv
+```
 
-## Usage
+**4. Activate the virtual environment**
 
-* **Local Execution:** Launch Jupyter Notebook or JupyterLab from the root directory and open the respective `.ipynb` file:
-  ```bash
-  jupyter notebook
-  ```
-* **Google Colab:** Upload the individual `.ipynb` files directly to [Google Colab](https://google.com) to run them with free GPU/TPU acceleration.
+Mac/Linux:
+```bash
+source venv/bin/activate
+```
 
-## License
+Windows:
+```bash
+venv\Scripts\activate
+```
 
-This repository is intended for educational and academic purposes.
+**5. Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**6. Run a Python practical**
+
+```bash
+python filename.py
+```
+
+## Practical List
+
+The repository includes practical implementations of Deep Learning concepts.
+
+New practicals will be added regularly.
+
+## Learning Objectives
+
+- Understand the fundamentals of Deep Learning.
+- Implement Artificial Neural Networks.
+- Learn the working of artificial neurons.
+- Understand inputs, weights, bias, and activation functions.
+- Develop practical Python programming skills.
+- Explore different Deep Learning algorithms and techniques.
+
+## Author
+
+**Neel Shah**
+
+GitHub: [Allied-Programmer525](https://github.com/Allied-Programmer525)
+
+---
+
+*Learning Deep Learning through hands-on Python implementations.*
