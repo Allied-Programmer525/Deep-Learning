@@ -23,7 +23,7 @@ The purpose of this repository is to understand theoretical concepts through pra
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Allied-Programmer525/Deep-Learning.git
 ```
 
 **2. Navigate to the project directory**
